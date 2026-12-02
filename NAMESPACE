@@ -1,1 +1,2 @@
 export(load)
+export(clear_cache)
