@@ -2,8 +2,6 @@
 
 The official R package for working with TurfBuilder data.
 
-It currently has one function, `load()`. It requests a TurfBuilder endpoint with your token and returns the CSV it sends back as a tibble.
-
 ## Install
 
 ```r
@@ -11,24 +9,24 @@ It currently has one function, `load()`. It requests a TurfBuilder endpoint with
 remotes::install_github("TurfBuilder/TurfBuilder-R")
 ```
 
-The package needs [httr2](https://httr2.r-lib.org/) and [readr](https://readr.tidyverse.org/). Install them first if they are missing.
+The package needs [httr2](https://httr2.r-lib.org/) and [readr](https://readr.tidyverse.org/). Please install them before using this library.
 
 ## Use
 
 ```r
-library(TurfBuilder)
-
-data <- load(
-  endpoint = "https://example.com/api/data.csv",
+data <- TurfBuilder::load(
+  endpoint = "https://r.turfbuilder.org/381YIjrMyo6-MhB6MHx0c",
   token = Sys.getenv("TURFBUILDER_TOKEN")
 )
 ```
 
-Keep the token in an environment variable, not in your script.
+Ideally, you should keep the token in an environment variable, not in your script if you intend on sharing your code with anyone outside of the scope of who may access your accounts data. 
 
-`load()` has the same name as `base::load()`. Once the package is attached, `load()` runs the TurfBuilder one. Call `base::load()` if you need the original.
+TurfBuilder tokens have short lifespans so you'll need to refresh that token as needed.
 
-Full details are in the help page: `?load`.
+`load()` has the same name as `base::load()`, so the package does not export it. Always call it with the `TurfBuilder::` prefix. Running `library(TurfBuilder)` does not change what plain `load()` does.
+
+Full details are in the help page: `help("load", package = "TurfBuilder")`.
 
 ## License
 

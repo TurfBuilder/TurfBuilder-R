@@ -23,13 +23,14 @@ The request fails with an error if the endpoint returns an HTTP error
 status, such as 401 for a bad token.
 }
 \details{
-This function has the same name as \code{base::load()}. Once the package is
-attached, calling \code{load()} runs this one. To call the base version,
-use \code{base::load()}.
+This function has the same name as \code{base::load()}, so the package does
+not export it. Call it as \code{TurfBuilder::load()}. Attaching the package
+with \code{library(TurfBuilder)} does not change what plain \code{load()}
+does.
 }
 \examples{
 \dontrun{
-data <- load(
+data <- TurfBuilder::load(
   endpoint = "https://example.com/api/data.csv",
   token = Sys.getenv("TURFBUILDER_TOKEN")
 )

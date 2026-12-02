@@ -1,1 +1,2 @@
-exportPattern("^[[:alpha:]]+")
+# Nothing is exported on purpose. Call functions as TurfBuilder::load() so
+# they never mask base functions such as base::load().
