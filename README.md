@@ -12,8 +12,6 @@ The official R package for working with TurfBuilder data.
 remotes::install_github("TurfBuilder/TurfBuilder-R")
 ```
 
-The package needs [httr2](https://httr2.r-lib.org/) and [readr](https://readr.tidyverse.org/). Please install them before using this library.
-
 ## Use
 
 ```r

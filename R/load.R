@@ -1,10 +1,7 @@
-library(httr2)
-library(readr)
-
 load <- function(endpoint, token) {
-  response <- request(endpoint) |>
-    req_auth_bearer_token(token) |>
-    req_perform()
+  response <- httr2::request(endpoint) |>
+    httr2::req_auth_bearer_token(token) |>
+    httr2::req_perform()
 
-  return(read_csv(resp_body_string(response)))
+  return(readr::read_csv(httr2::resp_body_string(response)))
 }

@@ -11,5 +11,10 @@ Authors@R: c(
   )
 Description: Official R package for working with TurfBuilder data.
 License: GNU GPL-3.0
+Depends:
+    R (>= 4.1.0)
+Imports:
+    httr2,
+    readr
 Encoding: UTF-8
 LazyData: true
