@@ -20,11 +20,12 @@ data <- TurfBuilder::load(
 )
 ```
 
+> [!NOTE]
+> The endpoint `https://r.turfbuilder.org/` only works with the official TurfBuilder hosted service. If you use a self-hosted instance, or an isolated instance set up for your organization, use the URL your administrator gave you instead.
+
 Ideally, you should keep the token in an environment variable, not in your script if you intend on sharing your code with anyone outside of the scope of who may access your accounts data. 
 
 TurfBuilder tokens have short lifespans so you'll need to refresh that token as needed.
-
-`load()` has the same name as `base::load()`, so the package does not export it. Always call it with the `TurfBuilder::` prefix. Running `library(TurfBuilder)` does not change what plain `load()` does.
 
 Full details are in the help page: `help("load", package = "TurfBuilder")`.
 
