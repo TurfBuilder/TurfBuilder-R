@@ -19,8 +19,10 @@ by \code{readr::read_csv()}.
 Sends a request to the provided TurfBuilder endpoint, authorized with the
 token, and reads the CSV in the response into a tibble.
 
-The request fails with an error if the endpoint returns an HTTP error
-status, such as 401 for a bad token.
+The function stops with a plain message when something is wrong: no token
+given, an expired or invalid token, an endpoint that returns nothing
+(data not found), or no connection to the data provider. Any other HTTP
+error status is reported as a standard HTTP error.
 }
 \details{
 This function has the same name as \code{base::load()}. Call it as
