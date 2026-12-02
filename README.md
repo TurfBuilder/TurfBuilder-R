@@ -1,4 +1,7 @@
-# TurfBuilder
+> [!TIP]
+> If you're looking for the main TurfBuilder repository, please visit https://github.com/joeldesante/TurfBuilder
+
+# TurfBuilder (R Package)
 
 The official R package for working with TurfBuilder data.
 
