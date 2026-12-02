@@ -23,10 +23,11 @@ The request fails with an error if the endpoint returns an HTTP error
 status, such as 401 for a bad token.
 }
 \details{
-This function has the same name as \code{base::load()}, so the package does
-not export it. Call it as \code{TurfBuilder::load()}. Attaching the package
-with \code{library(TurfBuilder)} does not change what plain \code{load()}
-does.
+This function has the same name as \code{base::load()}. Call it as
+\code{TurfBuilder::load()} and do not attach the package with
+\code{library(TurfBuilder)}. Attaching it makes plain \code{load()} run this
+function instead of the base one. To call the base version after attaching,
+use \code{base::load()}.
 }
 \examples{
 \dontrun{
